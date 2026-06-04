@@ -1,4 +1,4 @@
-# clearnames
+# Clear Names
 
 An Ableton Live extension built with `@ableton-extensions/sdk`.
 
@@ -16,7 +16,7 @@ The path to Ableton Live's Extension Host module is stored in `.env` as
 `EXTENSION_HOST_PATH`. This isn't included in this repo as you may be
 using a different version of Live installed in a different place, or
 be on a different OS. So please generate a dummy extension using the
-instrucitons in SDK documentation and copy the .env from that into
+instructions in SDK documentation and copy the .env from that into
 the top level of this repo if you want to build it yourself.
 
 ## Scripts
